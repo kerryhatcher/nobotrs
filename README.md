@@ -26,9 +26,9 @@ or model downloads.
 </p>
 
 > [!IMPORTANT]
-> **Authorship detection did not qualify.** In an independent pilot, nobotrs
-> caught 2 of 104 generated samples and falsely flagged 2 of 89 human
-> samples. Use findings for editing review only. See the
+> **Authorship detection is not accurate enough to rely on.** nobotrs does
+> not offer a human-or-bot verdict. Its detection signals are used
+> internally as a check, and findings are for editing review only. See the
 > [full assessment](docs/evaluation/final-assessment.md).
 
 ## ✨ Features
